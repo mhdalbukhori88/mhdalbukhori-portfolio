@@ -1,0 +1,18 @@
+export const personal = {
+  name: "Mhd Al Bukhori",
+  initials: "MAB",
+  title: "Fullstack Web Developer & Software Engineer",
+  location: "Medan, North Sumatra, Indonesia",
+  email: "mhdalbukhori026@gmail.com",
+  phone: "+6287790199115",
+  whatsapp: "https://wa.me/6287790199115",
+  linkedin: "https://linkedin.com/in/mhd-al-bukhori",
+  instagram: "https://instagram.com/mhdalbukhori_",
+  github: "https://github.com/mhdalbukhori88",
+  cv: "/cv.pdf",
+  profilePhoto: "/profile.jpg",
+  currentCompany: "Rana Platform",
+  openToWork: true,
+  availability: "Immediate",
+  workType: ["On-site", "Remote", "Hybrid"],
+}
